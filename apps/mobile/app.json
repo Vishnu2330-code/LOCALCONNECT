@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "LOCALCONNECT",
+    "slug": "localconnect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6C4CF1"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.localconnect.app"
+    },
+    "android": {
+      "package": "in.localconnect.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6C4CF1"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow LOCALCONNECT to use your location to find nearby verified service providers in Madurai."
+        }
+      ]
+    ],
+    "scheme": "localconnect",
+    "extra": {
+      "eas": {
+        "projectId": "localconnect-tiruppur-marketplace"
+      }
+    }
+  }
+}

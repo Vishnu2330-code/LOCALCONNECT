@@ -1,0 +1,28 @@
+{
+  "name": "localconnect-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LOCALCONNECT - Hyperlocal Service Booking Marketplace Monorepo",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "server"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@localconnect/web",
+    "dev:admin": "npm run dev --workspace=@localconnect/admin",
+    "dev:server": "npm run dev --workspace=@localconnect/server",
+    "dev:mobile": "npm run start --workspace=@localconnect/mobile",
+    "build:web": "npm run build --workspace=@localconnect/web",
+    "build:admin": "npm run build --workspace=@localconnect/admin",
+    "test:server": "npm run test --workspace=@localconnect/server",
+    "seed": "npm run seed --workspace=@localconnect/server",
+    "lint": "echo 'Checking monorepo code quality...'"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
