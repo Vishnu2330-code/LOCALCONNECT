@@ -20,7 +20,7 @@ All components across the entire full-stack LOCALCONNECT platform are actively r
 | **Consumer Website** | [http://localhost:5173](http://localhost:5173) | 🟢 **HTTP 200 OK (Live)** | 3D city scene, category explorer, booking wizards, tracking, and customer portal. |
 | **Administrator Console** | [http://localhost:5174](http://localhost:5174) | 🟢 **HTTP 200 OK (Live)** | Provider KYC verifications, booking oversight, platform dispute triage, audit trails. |
 | **Backend REST API & Sockets** | [http://localhost:5000](http://localhost:5000) | 🟢 **HTTP 200 OK (Live)** | Express `/api/v1` routes with Swagger docs (`/api/docs`), CORS, rate limiting, and Socket.IO. |
-| **MongoDB Database** | `mongodb://127.0.0.1:27018/localconnect` | 🟢 **Active** | Replica-ready standalone instance on port 27018 with compound unique indexes. |
+| **MongoDB Database** | `mongodb://127.0.0.1:27017/localconnect` | 🟢 **Active** | Standalone instance on port 27017 with compound unique indexes. |
 | **Android Mobile Application** | `@localconnect/mobile` | 🟢 **Ready for Emulator** | Expo Router with dual-role bottom tab navigation (`app/(customer)` & `app/(provider)`). |
 
 ---

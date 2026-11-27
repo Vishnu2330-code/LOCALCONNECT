@@ -5,7 +5,7 @@
 - **Admin Console:** `http://localhost:5174`
 - **Backend REST API:** `http://localhost:5000`
 - **Swagger Documentation:** `http://localhost:5000/api/docs`
-- **MongoDB Database:** `mongodb://127.0.0.1:27018/localconnect`
+- **MongoDB Database:** `mongodb://127.0.0.1:27017/localconnect`
 
 ## 2. Production Web Hosting (Vercel / Netlify)
 The React web applications are built into static bundles:

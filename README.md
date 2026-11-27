@@ -23,7 +23,7 @@
 | **Admin Web Console** | React 18, Vite, Tailwind, Recharts | `http://localhost:5174` | KYC verification review, dispute handling, booking oversight, audit history |
 | **Backend REST API** | Node.js 24, Express, Socket.IO, Zod | `http://localhost:5000` | Versioned REST API `/api/v1` & WebSocket real-time channels |
 | **Swagger Documentation**| OpenAPI / Swagger UI | `http://localhost:5000/api/docs` | Interactive API documentation |
-| **MongoDB Database** | MongoDB v7.0 (2dsphere geospatial) | `mongodb://127.0.0.1:27018/localconnect` | Data store with atomic slot reservation & unique indexes |
+| **MongoDB Database** | MongoDB v7.0 (2dsphere geospatial) | `mongodb://127.0.0.1:27017/localconnect` | Data store with atomic slot reservation & unique indexes |
 | **Android Mobile App** | React Native, Expo Router, SecureStore | Expo Go / APK / AAB | Cross-platform mobile app with customer & provider interfaces |
 
 ---
